@@ -21,4 +21,5 @@ IRenderer.h, RenderableObject.h, Renderer.h, Renderer.cpp위주의 변경사항�
 
 *3 인터페이스화는 Update에 RenderableObject 혹은 render에 NonRenderableObject가 입력되는것을 방지하기위해 사용합니다.
 IUpdater.h, IRenderer.h, Renderer.h, Renderer.cpp위주의 변경사항이 있습니다.  
+[Renderer.cpp 변경 사항](https://github.com/abin7989/3D_Game_architecture/blob/5e28ab2186e5183c92ab465c6eba0358a0e16686/OpenGlSample/Renderer.cpp#L72)
 
