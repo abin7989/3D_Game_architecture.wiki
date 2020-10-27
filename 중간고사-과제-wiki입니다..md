@@ -18,13 +18,13 @@ A,D 를 통해 좌우로 움직임을 줄 수 있습니다.
 [Renderer.h 인터페이스](https://github.com/abin7989/3D_Game_architecture/blob/9286130946e0dd8e6cfe96cb816edae394b983c6/OpenGlSample/Renderer.h#L13)  
 [main update](https://github.com/abin7989/3D_Game_architecture/blob/9286130946e0dd8e6cfe96cb816edae394b983c6/OpenGlSample/main.cpp#L90)  
 
-*2 게임 구성은 엔터를 누르면 게임이 시작 되며  
+*2 게임 구성은 엔터를 누르면 게임이 시작 됩니다.  
 특정 높이에서 큐브가 생성되며  
 플레이어는 좌우 동작을 활용하여 큐브를 획득 하는 방식입니다.  
 큐브와 스피어의 충돌체크는 큐브의 위치 벡터와 스피어의 위치 벡터를 제외한  
-모든 조건이 동일할 때 위치 좌표를 통해 충돌 체크를 하였습니다.  
-좌우 판단은 위치좌표의 z값, 상하 판단은 위치좌표의 y값으로 진행하였습니다.  
-게임 종료는 윈도우 창 하단과 큐브가 충돌 할 시 윈도우 창이 종료되며 게임을 종료하였습니다.  
+모든 조건이 동일할 때 위치 벡터를 통해 충돌 체크를 하였습니다.  
+좌우 판단은 위치 벡터의 z값, 상하 판단은 위치 벡터의 y값으로 진행하였습니다.  
+게임 종료는 윈도우 창 하단과 큐브가 충돌 할 시 윈도우 창이 종료되며 게임을 종료됩니다.  
 [gamecontroller 게임 구성 관련](https://github.com/abin7989/3D_Game_architecture/blob/9286130946e0dd8e6cfe96cb816edae394b983c6/OpenGlSample/gamecontroller.cpp#L18)  
 [objdata.h 게임 구성 관련 변수](https://github.com/abin7989/3D_Game_architecture/blob/9286130946e0dd8e6cfe96cb816edae394b983c6/OpenGlSample/objdata.h#L21)  
 [objdata.cpp 게임 구성 관련 함수](https://github.com/abin7989/3D_Game_architecture/blob/9286130946e0dd8e6cfe96cb816edae394b983c6/OpenGlSample/objdata.cpp#L30)  
