@@ -26,6 +26,10 @@ A,D 를 통해 좌우로 움직임을 줄 수 있습니다.
 좌우 판단은 위치좌표의 z값, 상하 판단은 위치좌표의 y값으로 진행하였습니다.  
 게임 종료는 윈도우 창 하단과 큐브가 충돌 할 시 윈도우 창이 종료되며 게임을 종료하였습니다.  
 [gamecontroller 게임 구성 관련](https://github.com/abin7989/3D_Game_architecture/blob/9286130946e0dd8e6cfe96cb816edae394b983c6/OpenGlSample/gamecontroller.cpp#L18)  
+[objdata.h 게임 구성 관련 변수](https://github.com/abin7989/3D_Game_architecture/blob/9286130946e0dd8e6cfe96cb816edae394b983c6/OpenGlSample/objdata.h#L21)  
+[objdata.cpp 게임 구성 관련 함수](https://github.com/abin7989/3D_Game_architecture/blob/9286130946e0dd8e6cfe96cb816edae394b983c6/OpenGlSample/objdata.cpp#L30)  
+[sphere.h 게임 구성 관련 변수](https://github.com/abin7989/3D_Game_architecture/blob/9286130946e0dd8e6cfe96cb816edae394b983c6/OpenGlSample/sphere.h#L16)  
+[sphere.cpp 게임 구성 관련 함수](https://github.com/abin7989/3D_Game_architecture/blob/9286130946e0dd8e6cfe96cb816edae394b983c6/OpenGlSample/sphere.cpp#L30)
 
 게임 구성 및 키보드 조작 이외의 추가 기능은 구현하지 못하였습니다.  
 이상으로 중간고사 과제 wiki를 마치겠습니다. 
