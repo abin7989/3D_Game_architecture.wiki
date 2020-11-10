@@ -1,1 +1,1 @@
-Welcome to the 3D_Game_architecture wiki!
+# [9주차 실습입니다.](https://github.com/abin7989/3D_Game_architecture/wiki/9%EC%A3%BC%EC%B0%A8-%EC%8B%A4%EC%8A%B5%EC%9E%85%EB%8B%88%EB%8B%A4.)
