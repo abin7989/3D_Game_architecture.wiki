@@ -17,7 +17,7 @@ CompositeObj는 update template를 통해 do while문에서 동작합니다.
 # 1-1. Scene Graph 구성에 있어 부족한점  
 
  Scene Graph와 배열에 대한 이해도 부족으로 인하여 회전값을 정상적으로 설정하지 못하였습니다.  
-또한 하나의 헤더 파일에서 여러개의 동적 할당을 할 경우 각각의 오브젝트의 설정값을 정하지 못하여  
+또한 하나의 헤더 파일을 main에서 여러개의 동적 할당을 할 경우 각각의 오브젝트의 설정값을 정하지 못하여  
 main에서 오브젝트의 transform 설정과 CompositeObj의 add를 사용 하였습니다.
 
 # 2. 게임 구성  
